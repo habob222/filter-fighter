@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Filter fighter </title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<video autoplay muted loop class="bg-video">
+  <source src="15307104_2160_3840_30fps.mp4" type="video/mp4">
+</video>
+
+<section class="hero">
+  <div class="overlay"></div>
+
+  <div class="content">
+    <p class="tag">FILTER FIGHTER</p>
+    <h1>
+      Every breath<br>
+      costs a future.
+    </h1>
+
+    <p class="desc">
+      Egypt's cement factories release 4.2 million tons of PM2.5 annually.
+      Our integrated filtration and smart irrigation system transforms
+      industrial waste into agricultural abundance.
+    </p>
+
+    <button class="btn">
+      Explore the Solution
+      <span>▼</span>
+    </button>
+
+    <div class="scroll">
+      <div class="line"></div>
+      <span>SCROLL</span>
+    </div>
+  </div>
+</section><br>
+
+<section>
+<h2 style="text-align:center;margin-bottom:40px">Problem</h2>
+<div class="grid">
+<div class="card">Air Pollution</div>
+<div class="card">Water Waste</div>
+<div class="card">Soil Damage</div>
+</div>
+</section>
+
+<div class="filter-show"></div>
+<section>
+<h2 style="text-align:center;margin-bottom:40px">Solution</h2>
+<div class="grid">
+<a href="air.html"><div class="card">Air purification</div></a>
+<a href="water.html"><div class="card">Water filtiration</div></a>
+<div classcard">Smart irrigation</div>
+</div>
+</section>
+<br>
+
+<section>
+<h2 style="text-align:center;margin-bottom:40px">Live Monitor</h2>
+<div class="stats">
+</a><div class="stat"><h2 id="water">0</h2><p>Water</p></div>
+<div class="stat"><h2 id="purity">0%</h2><p>Purity</p></div>
+<div class="stat"><h2 id="pollution">0</h2><p>Removed</p></div>
+</div>
+</section>
+
+<footer>Filter fighter</footer>
+
+<script>
+
+  const video = document.querySelector(".bg-video");
+
+window.addEventListener("scroll", () => {
+  let scroll = window.scrollY;
+
+  let opacity = 1 - scroll / 500;
+
+  if (opacity < 0) opacity = 0;
+
+  video.style.opacity = opacity;
+});
+
+/* glow cursor */
+document.addEventListener("mousemove",e=>{
+ document.getElementById("cursor").style.left=e.clientX+"px"
+ document.getElementById("cursor").style.top=e.clientY+"px"
+})
+
+/* stats */
+function animate(id,end){let n=0;let t=setInterval(()=>{n+=end/100;if(n>=end){n=end;clearInterval(t)}document.getElementById(id).innerText=Math.floor(n)},20)}
+animate("water",3000)
+animate("pollution",20000)
+let p=0;let pi=setInterval(()=>{p++;document.getElementById("purity").innerText=p+"%";if(p>=99)clearInterval(pi)},15)
+
+</script>
+</body>
+</html>
