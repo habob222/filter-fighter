@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Water Filtration System</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #eaf6ff;
+      color: #1f2937;
+      display: flex;
+      justify-content: center;
+      padding: 30px;
+    }
+
+    .container {
+      max-width: 900px;
+      width: 100%;
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 30px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: #6b7280;
+      margin-bottom: 30px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .card {
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      padding: 15px;
+      margin-bottom: 12px;
+      transition: 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+    }
+
+    .card h3 {
+      margin: 0 0 5px 0;
+    }
+
+    .card p {
+      margin: 0;
+      font-size: 14px;
+      color: #4b5563;
+    }
+
+    .image-box {
+      text-align: center;
+    }
+
+    .image-box img {
+      width: 100%;
+      max-width: 350px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    .output {
+      margin-top: 15px;
+      text-align: center;
+    }
+
+    .features {
+      margin-top: 30px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      text-align: center;
+    }
+
+    .feature {
+      background: #dbeafe;
+      padding: 10px;
+      border-radius: 10px;
+      font-size: 14px;
+    }
+
+    @media (max-width: 768px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      .features {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>Water Filtration System</h1>
+    <p class="subtitle">A simple layered system that removes impurities and improves water quality</p>
+
+    <div class="grid">
+
+      <div>
+        <div class="card">
+          <h3>Layer 1</h3>
+          <p>Removes large particles like dust and debris</p>
+        </div>
+
+        <div class="card">
+          <h3>Layer 2</h3>
+          <p>Sand layer filters smaller suspended solids</p>
+        </div>
+
+        <div class="card">
+          <h3>Layer 3</h3>
+          <p>Activated carbon reduces odor and fine impurities</p>
+        </div>
+
+        <div class="card">
+          <h3>Layer 4</h3>
+          <p>Gravel supports flow and drainage balance</p>
+        </div>
+      </div>
+
+      <div class="image-box">
+        <img src="Untitled.png" alt="water filter" />
+        <div class="output">
+          <h3>Output</h3>
+          <p>Cleaner water with improved clarity and reduced contamination</p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="features">
+      <div class="feature">Improves water quality</div>
+      <div class="feature">Removes contaminants</div>
+      <div class="feature">Low cost design</div>
+      <div class="feature">Easy maintenance</div>
+    </div>
+
+  </div>
+
+</body>
+</html>
